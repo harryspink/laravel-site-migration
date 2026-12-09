@@ -17,7 +17,7 @@ it('recognises the addresses Cloudflare answers from', function (string $ip) {
 it('does not take other addresses for Cloudflare', function (string $ip) {
     expect(Cloudflare::owns($ip))->toBeFalse();
 })->with([
-    '203.0.113.10', '49.13.27.177', '217.20.121.230',
+    '203.0.113.10', '192.0.2.44', '198.51.100.7', '8.8.8.8',
     '104.15.255.255', '104.28.0.0',          // just outside 104.16.0.0/12
     '172.63.255.255', '172.72.0.0',          // just outside 172.64.0.0/13
     '188.114.95.255', '188.114.112.0',       // just outside 188.114.96.0/20
